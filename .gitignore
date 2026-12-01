@@ -1,0 +1,24 @@
+﻿# Credenciais e dependencias
+.env
+**/.env
+node_modules/
+
+# Flutter e Dart
+.dart_tool/
+**/.dart_tool/
+build/
+**/build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# IDE e arquivos temporarios
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
+
+# Projeto antigo
+macyp_app/
